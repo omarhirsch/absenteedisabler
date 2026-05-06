@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AbsenteeDisabler", "AbsenteeDisabler\AbsenteeDisabler.csproj", "{883F28AE-4ABD-44F1-A176-A7672DA7F834}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AbsenteeLib", "AbsenteeLib\AbsenteeLib.csproj", "{719C99F5-3A55-468F-9023-9C210454A3B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{883F28AE-4ABD-44F1-A176-A7672DA7F834}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{883F28AE-4ABD-44F1-A176-A7672DA7F834}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{883F28AE-4ABD-44F1-A176-A7672DA7F834}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{883F28AE-4ABD-44F1-A176-A7672DA7F834}.Release|Any CPU.Build.0 = Release|Any CPU
+		{719C99F5-3A55-468F-9023-9C210454A3B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{719C99F5-3A55-468F-9023-9C210454A3B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{719C99F5-3A55-468F-9023-9C210454A3B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{719C99F5-3A55-468F-9023-9C210454A3B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C92D0169-1AAD-4046-913C-DB979FBD2E6F}
+	EndGlobalSection
+EndGlobal
